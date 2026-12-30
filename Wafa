@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "active_type": "telegram",
   "telegram_url": "https://t.me/loveryt1701",
   "update_url": "https://t.me/loveryt1701",

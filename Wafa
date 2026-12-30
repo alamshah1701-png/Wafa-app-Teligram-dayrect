@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "active_type": "telegram",
+  "telegram_url": "https://t.me/loveryt1701",
+  "update_url": "https://t.me/loveryt1701",
+  "message_box": {
+    "telegram_url": "https://t.me/loveryt1701"
+  },
+  "update_box": {
+    "update_url": "https://t.me/loveryt1701"
+  }
+}
